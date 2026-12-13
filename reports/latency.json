@@ -1,0 +1,23 @@
+{
+  "device": "NVIDIA RTX A2000 12GB",
+  "batch_size": 1,
+  "warmup": 30,
+  "timed": 200,
+  "disk_decode_transform_ms_per_image_cpu": 2.2524377391876085,
+  "full": {
+    "median_ms": 2.69977605342865,
+    "p95_ms": 2.751487970352173,
+    "mean_ms": 2.8755251359939575,
+    "train_wall_seconds": 2675.722212791443,
+    "peak_train_alloc_gib": 2.7559189796447754,
+    "peak_train_reserved_gib": 4.17578125
+  },
+  "no_mask": {
+    "median_ms": 2.713599920272827,
+    "p95_ms": 2.8120575547218323,
+    "mean_ms": 2.893557764291763,
+    "train_wall_seconds": 2668.5366246700287,
+    "peak_train_alloc_gib": 2.7559189796447754,
+    "peak_train_reserved_gib": 4.17578125
+  }
+}

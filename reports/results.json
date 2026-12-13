@@ -1,0 +1,69 @@
+{
+  "n_predictions": 30400,
+  "thresholds": {
+    "full": 0.4928364575386042,
+    "no_mask": 0.5571949177100058
+  },
+  "gallery_ids": [
+    "test_84d588fa2e8173a5",
+    "test_f0f10a160137b47b",
+    "test_adcbd7e15a51c6a3",
+    "test_f9f7db84f8f263f3",
+    "test_947e054d33c92563",
+    "test_c15341d3c5a84a73",
+    "test_d818ac30a27456e2",
+    "test_e0323f0246bb6275"
+  ],
+  "primary": [
+    {
+      "generator_group": "progan",
+      "comparison": "full_minus_no_mask",
+      "model": "full-no_mask",
+      "condition": "original",
+      "metric": "ap",
+      "observed": -0.0007220044631912614,
+      "lo": -0.002438693434292699,
+      "hi": 0.0005346254900413724
+    },
+    {
+      "generator_group": "FLUX.1-schnell",
+      "comparison": "full_minus_no_mask",
+      "model": "full-no_mask",
+      "condition": "original",
+      "metric": "ap",
+      "observed": -0.010577215824283615,
+      "lo": -0.015667809806695975,
+      "hi": -0.006092237586619868
+    },
+    {
+      "generator_group": "PixArt-Sigma-XL-2-1024-MS",
+      "comparison": "full_minus_no_mask",
+      "model": "full-no_mask",
+      "condition": "original",
+      "metric": "ap",
+      "observed": -0.0022843771201587204,
+      "lo": -0.005170280995586219,
+      "hi": -6.138147927943384e-06
+    },
+    {
+      "generator_group": "stable-diffusion-3-medium-diffusers",
+      "comparison": "full_minus_no_mask",
+      "model": "full-no_mask",
+      "condition": "original",
+      "metric": "ap",
+      "observed": -0.0011313724403627656,
+      "lo": -0.004881533407576679,
+      "hi": 0.001709125763150701
+    },
+    {
+      "generator_group": "unseen_mean",
+      "comparison": "full_minus_no_mask",
+      "model": "full-no_mask",
+      "condition": "original",
+      "metric": "ap",
+      "observed": -0.0046643217949350335,
+      "lo": -0.006937103291154921,
+      "hi": -0.0027097929554701556
+    }
+  ]
+}

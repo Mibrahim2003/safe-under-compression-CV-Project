@@ -1,0 +1,105 @@
+{
+  "when": "2026-12-13 23:30:28",
+  "official_weights": {
+    "path": "third_party/SAFE/checkpoint/checkpoint-best.pth",
+    "exists": true,
+    "size_bytes": 5840638,
+    "sha256": "b3f5ecfb46a154ed553aaaf4bf3ba59182310726ddb0cbb1fe42bd0e22d2f20e",
+    "is_lfs_pointer": false,
+    "provenance": "third_party/SAFE git tree at pinned commit 4e99872 (official repository)",
+    "load_mode": "weights_only=True",
+    "top_level_keys": [
+      "model"
+    ],
+    "shapes_match": true,
+    "strict_load": "ok",
+    "status": "done",
+    "n_images": 64,
+    "wrapper_vs_direct_max_abs_diff": 1.1705017917404414e-05,
+    "mean_score_real": 0.04266128187923219,
+    "mean_score_generated": 0.9551255310445919,
+    "class_direction_ok": true,
+    "batch_ap": 1.0,
+    "batch_acc_at_0p5": 1.0,
+    "note": "Sanity check only. Never used to initialise or rank student models."
+  },
+  "debug_overfit": {
+    "n_images": 64,
+    "steps": 60,
+    "first_loss": 0.7644813060760498,
+    "last_loss": 0.19869646430015564,
+    "min_loss": 0.1986503303050995,
+    "decreased": true,
+    "note": "debug only, weights discarded"
+  },
+  "paired": {
+    "samples": 192,
+    "premask_identical": true,
+    "b_equals_premask": true,
+    "a_changed": 105,
+    "epochs_checked": [
+      0,
+      1
+    ],
+    "epoch_changes_augmentation": true,
+    "eval_tensors_identical_across_calls": true,
+    "ok": true
+  },
+  "resume": {
+    "bitwise_equal": true,
+    "max_abs_param_diff": 0.0
+  },
+  "throughput": [
+    {
+      "variant": "full",
+      "num_workers": 4,
+      "microbatch": 32,
+      "accum": 4,
+      "warmup_updates": 10,
+      "timed_updates": 60,
+      "images_per_second": 162.44479415198742,
+      "seconds_per_update": 0.7879599999999999,
+      "lr_range": [
+        0.00032,
+        0.002208
+      ],
+      "loss_first": 0.78125,
+      "loss_last": 0.786906,
+      "peak_alloc_gib": 2.788196086883545,
+      "peak_reserved_gib": 6.2734375,
+      "gpu_util_mean": 96.34545454545454,
+      "gpu_util_median": 99.0,
+      "gpu_mem_used_max_mib": 6985.0,
+      "validation_pass_seconds_1600": 4.915516138076782,
+      "estimate_two_runs_seconds": 5241.370645523071,
+      "estimate_two_runs_hours": 1.4559362904230753,
+      "estimate_formula": "2*20*20000/ips + 40*val_pass + 40*3s checkpoint"
+    },
+    {
+      "variant": "no_mask",
+      "num_workers": 4,
+      "microbatch": 32,
+      "accum": 4,
+      "warmup_updates": 10,
+      "timed_updates": 60,
+      "images_per_second": 160.97254244393207,
+      "seconds_per_update": 0.7951666666666668,
+      "lr_range": [
+        0.00032,
+        0.002208
+      ],
+      "loss_first": 0.782773,
+      "loss_last": 0.75424,
+      "peak_alloc_gib": 2.8043346405029297,
+      "peak_reserved_gib": 6.2890625,
+      "gpu_util_mean": 96.10810810810811,
+      "gpu_util_median": 99.0,
+      "gpu_mem_used_max_mib": 7001.0,
+      "validation_pass_seconds_1600": 4.947038412094116,
+      "estimate_two_runs_seconds": 5287.673203150432,
+      "estimate_two_runs_hours": 1.468798111986231,
+      "estimate_formula": "2*20*20000/ips + 40*val_pass + 40*3s checkpoint"
+    }
+  ],
+  "decision": "PROCEED: GPU works, paired checks pass, resume reproduces uninterrupted training, budget recorded."
+}

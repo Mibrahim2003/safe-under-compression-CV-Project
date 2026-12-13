@@ -1,0 +1,57 @@
+{
+  "when": "2026-12-14 01:15:12",
+  "env": {
+    "python": "3.10.12",
+    "platform": "Linux-7.1.1-76070101-generic-x86_64-with-glibc2.35",
+    "pip_check": "No broken requirements found.",
+    "nvidia_smi": "NVIDIA RTX A2000 12GB, 595.84, 12282 MiB, 483 MiB, 70.00 W",
+    "pillow": "12.3.0",
+    "libjpeg": "6.2",
+    "libjpeg_turbo": true,
+    "upstream_commit": "4e998724651b227def64f5be0cd60c0aa1552c35",
+    "n_locked_packages": 121
+  },
+  "gpu": {
+    "torch": "2.8.0+cu126",
+    "cuda_runtime": "12.6",
+    "cudnn": 91002,
+    "device": "NVIDIA RTX A2000 12GB",
+    "capability": [
+      8,
+      6
+    ],
+    "gpu_free_gib": 10.53289794921875,
+    "gpu_total_gib": 11.6204833984375,
+    "safe_trainable_params": 1438274,
+    "logits_shape": [
+      4,
+      2
+    ],
+    "loss": 0.7721222639083862,
+    "grads_finite": true,
+    "hh_shape": [
+      4,
+      3,
+      256,
+      256
+    ]
+  },
+  "disk": {
+    "free_gib": 139.83360290527344,
+    "total_gib": 459.5223274230957,
+    "planned_peak_gib": 8.46,
+    "reserve_gib": 30.0,
+    "ok": true,
+    "items": {
+      "progan_val_zip": 0.78,
+      "progan_testset_zip": 0.78,
+      "train_images_20k_plus_alternates": 2.2,
+      "val_test_images": 0.6,
+      "ditfake_selected_with_alternates": 3.5,
+      "checkpoints_logs_two_runs": 0.3,
+      "reports_and_figures": 0.3
+    },
+    "rejected_alternative": "download 69.8 GiB volumes + extract 69.8 GiB inner zip: 139.6 GiB + 30 GiB reserve > free"
+  },
+  "seconds": 3.6315486431121826
+}

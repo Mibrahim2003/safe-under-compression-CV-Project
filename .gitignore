@@ -1,0 +1,19 @@
+# Data, checkpoints, logs and private reports stay out of git
+.venv/
+data/
+runs/
+logs/
+*.pth
+*.pt
+reports/private/
+reports/gallery/
+__pycache__/
+*.pyc
+.pytest_cache/
+third_party/SAFE/
+.cache/
+demo/
+public_safe/
+manifests/
+CLAUDE.md
+notebooks/.ipynb_checkpoints/
